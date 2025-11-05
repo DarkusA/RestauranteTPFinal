@@ -20,7 +20,7 @@
                 }
             </div>
             <div id="loginDiv">
-                <button id="login" [disabled]="loginForm.invalid">Iniciar sesión</button>
+                <button class="login" [class.disabled]="loginForm.invalid" [disabled]="loginForm.invalid">Iniciar sesión</button>
             </div>
             <p>No tenés cuenta? <a routerLink="/register">Registrate como dueño</a></p>
         </form>

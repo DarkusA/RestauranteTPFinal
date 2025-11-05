@@ -1,9 +1,9 @@
 :root {
     // Colores
-    --color-primary: rgb(0, 0, 255);
-    --color-primary-background: lightblue;
-    --color-secondary: rgb(119, 255, 0);
-    --color-background: white;
+    --color-link: rgb(0, 0, 255);
+    --color-white: rgb(255, 255, 255);
     --color-black: rgb(30, 0, 0);
-    --color-error: red;
+    --color-error: rgb(255, 0, 0);
+    --color-disabled: rgb(128, 128, 128);
+    --color-disabled-background: rgb(245, 245, 220);
 }
